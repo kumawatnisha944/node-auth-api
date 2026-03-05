@@ -4,6 +4,9 @@ const multer = require("multer");
 const { stringify } = require("csv-stringify");
 const app = express();
 const PORT = process.env.PORT || 5000;
+app.get("/", (req, res) => {
+  res.send("Node Auth API is running 🚀");
+});
 // ============================Middleware============================
 app.use(express.json());
 
